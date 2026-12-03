@@ -31,10 +31,11 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
 
     <section class="cx-interlude" aria-label="Nossos números">
       <div class="cx-shell cx-interlude__in">
-        <div class="cx-interlude__statement cx-reveal"><span class="cx-overline">O QUE NOS DEFINE</span><h2>Menos ruído.<br><em>Mais impacto.</em></h2></div>
         <div class="cx-interlude__numbers">
-          <div class="cx-stat cx-reveal"><strong data-count="6">06</strong><span>PROJETOS EM DESTAQUE</span></div>
-          <div class="cx-stat cx-reveal"><strong data-count="5" data-suffix="+">05+</strong><span>SEGMENTOS DE NEGÓCIO</span></div>
+          <div class="cx-stat cx-reveal"><strong data-count="6" data-pad="1">06</strong><span>PROJETOS EM DESTAQUE</span><span class="cx-stat__meter" aria-hidden="true"><i></i></span></div>
+          <div class="cx-stat cx-reveal"><strong data-count="5" data-suffix="+" data-pad="1">05+</strong><span>TIPOS DE NEGÓCIO ATENDIDOS</span><span class="cx-stat__meter" aria-hidden="true"><i></i></span></div>
+          <div class="cx-stat cx-reveal"><strong data-count="100" data-suffix="%" data-pad="1">100%</strong><span>PENSADO PARA CELULAR</span><span class="cx-stat__meter" aria-hidden="true"><i></i></span></div>
+          <div class="cx-stat cx-reveal"><strong data-count="1" data-pad="1">1</strong><span>CAMINHO CLARO PARA CONTATO</span><span class="cx-stat__meter" aria-hidden="true"><i></i></span></div>
         </div>
       </div>
     </section>
@@ -59,7 +60,7 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
           <h3 id="cena-titulo-01" class="cx-scene__title cx-reveal">FLEK</h3>
           <p class="cx-scene__tagline cx-reveal">Contabilidade Tributária.</p>
           <p class="cx-scene__desc cx-reveal">Uma presença digital que transforma precisão em confiança.</p>
-          <a class="cx-scene__visit cx-reveal" href="../demos/contabilidade/" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração: FLEK">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
+          <a class="cx-scene__visit cx-reveal" href="/projetos/contabilidade-tributaria" aria-label="Ver página do projeto: FLEK">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="cx-scene__footer cx-shell" aria-hidden="true"><span>RS DIGITAL LAB / PORTFÓLIO</span><span>FRAME 01 : 06</span></div>
@@ -73,7 +74,7 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
           <h3 id="cena-titulo-02" class="cx-scene__title cx-reveal">Vanusa Alves</h3>
           <p class="cx-scene__tagline cx-reveal">Autoridade em cada detalhe.</p>
           <p class="cx-scene__desc cx-reveal">Clareza, credibilidade e uma assinatura visual à altura da sua história.</p>
-          <a class="cx-scene__visit cx-reveal" href="../demos/pericia/" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração: Vanusa Alves">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
+          <a class="cx-scene__visit cx-reveal" href="/projetos/pericia-judicial" aria-label="Ver página do projeto: Vanusa Alves">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="cx-scene__footer cx-shell" aria-hidden="true"><span>RS DIGITAL LAB / PORTFÓLIO</span><span>FRAME 02 : 06</span></div>
@@ -87,7 +88,7 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
           <h3 id="cena-titulo-03" class="cx-scene__title cx-reveal">Nanook Fitness</h3>
           <p class="cx-scene__tagline cx-reveal">O movimento começa aqui.</p>
           <p class="cx-scene__desc cx-reveal">Uma experiência que traduz inovação em potência para o negócio.</p>
-          <a class="cx-scene__visit cx-reveal" href="../demos/nanook/" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração: Nanook Fitness">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
+          <a class="cx-scene__visit cx-reveal" href="/projetos/nanook-fitness" aria-label="Ver página do projeto: Nanook Fitness">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="cx-scene__footer cx-shell" aria-hidden="true"><span>RS DIGITAL LAB / PORTFÓLIO</span><span>FRAME 03 : 06</span></div>
@@ -101,7 +102,7 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
           <h3 id="cena-titulo-04" class="cx-scene__title cx-reveal">RS Automação</h3>
           <p class="cx-scene__tagline cx-reveal">O futuro não espera.</p>
           <p class="cx-scene__desc cx-reveal">Tecnologia conectando conversas, pessoas e oportunidades.</p>
-          <a class="cx-scene__visit cx-reveal" href="../demos/rs-automacao/" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração: RS Automação">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
+          <a class="cx-scene__visit cx-reveal" href="/projetos/atendimento-automatico" aria-label="Ver página do projeto: RS Automação">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="cx-scene__footer cx-shell" aria-hidden="true"><span>RS DIGITAL LAB / PORTFÓLIO</span><span>FRAME 04 : 06</span></div>
@@ -115,7 +116,7 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
           <h3 id="cena-titulo-05" class="cx-scene__title cx-reveal">Cuidar no Lar</h3>
           <p class="cx-scene__tagline cx-reveal">Presença que acolhe.</p>
           <p class="cx-scene__desc cx-reveal">Um projeto sensível em que cada escolha comunica cuidado.</p>
-          <a class="cx-scene__visit cx-reveal" href="../demos/cuidar-no-lar-humanizada/" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração: Cuidar no Lar">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
+          <a class="cx-scene__visit cx-reveal" href="/projetos/cuidar-no-lar" aria-label="Ver página do projeto: Cuidar no Lar">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="cx-scene__footer cx-shell" aria-hidden="true"><span>RS DIGITAL LAB / PORTFÓLIO</span><span>FRAME 05 : 06</span></div>
@@ -129,7 +130,7 @@ export const cinemaMarkup = String.raw`<div class="cinema-page" id="inicio">
           <h3 id="cena-titulo-06" class="cx-scene__title cx-reveal">Mary Hellen</h3>
           <p class="cx-scene__tagline cx-reveal">O cuidado começa no encontro.</p>
           <p class="cx-scene__desc cx-reveal">Uma experiência digital humana, serena e memorável.</p>
-          <a class="cx-scene__visit cx-reveal" href="../demos/landing-mary-hellen/" target="_blank" rel="noopener noreferrer" aria-label="Abrir demonstração: Mary Hellen">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
+          <a class="cx-scene__visit cx-reveal" href="/projetos/psicologia-online" aria-label="Ver página do projeto: Mary Hellen">EXPLORAR ESTE PROJETO <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="cx-scene__footer cx-shell" aria-hidden="true"><span>RS DIGITAL LAB / PORTFÓLIO</span><span>FRAME 06 : 06</span></div>
